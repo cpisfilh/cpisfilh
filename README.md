@@ -6,7 +6,6 @@ Soy desarrollador Frontend con más de **3 años de experiencia** construyendo, 
 
 Me interesa la arquitectura de software, la optimización del rendimiento y la integración de herramientas de inteligencia artificial en el flujo de desarrollo.
 
-- 💻 Actualmente trabajo como **Frontend Developer en AXIOMA SOLUCIONES**.
 - 🚀 Experiencia desarrollando plataformas hoteleras, sistemas de reservas, backoffices y soluciones comerciales.
 - 🏗️ Explorando arquitecturas de microfrontends, Module Federation y patrones de diseño.
 - 🤖 Interesado en IA aplicada al desarrollo de software y agentes de programación.
